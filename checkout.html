@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | Patisserie Rose</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar py-2 text-center fw-medium">
+    <div class="container text-center">
+      <span><i class="bi bi-shield-lock me-1"></i> 256-Bit Encrypted Secure Checkout</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header py-3 border-bottom">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="d-flex align-items-center text-decoration-none">
+        <span class="font-heading fs-2 fw-bold text-dark me-2">Patisserie Rose</span>
+        <span class="badge bg-success text-white px-2 py-1 small">Secure Checkout</span>
+      </a>
+      <a href="cart.html" class="btn btn-outline-secondary rounded-pill px-3">
+        <i class="bi bi-arrow-left me-1"></i> Back to Cart
+      </a>
+    </div>
+  </header>
+
+  <!-- CHECKOUT SECTION -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h1 class="font-heading fs-3 fw-bold mb-4">Complete Your Order</h1>
+
+      <form id="checkoutForm">
+        <div class="row g-4">
+          <!-- FORM INPUTS COLUMN -->
+          <div class="col-lg-7">
+
+            <!-- Section 1: Customer Contact -->
+            <div class="card  rounded-4 shadow-sm p-4 mb-4">
+              <h5 class="font-heading mb-3"><i class="bi bi-person me-2 text-primary"></i> 1. Contact Information</h5>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="custName" class="form-label small fw-bold text-muted">Full Name *</label>
+                  <input type="text" class="form-control" id="custName" placeholder="Ananya Sharma" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="custEmail" class="form-label small fw-bold text-muted">Email Address *</label>
+                  <input type="email" class="form-control" id="custEmail" placeholder="ananya@example.com" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="custPhone" class="form-label small fw-bold text-muted">Mobile Phone (for delivery SMS)
+                    *</label>
+                  <input type="tel" class="form-control" id="custPhone" placeholder="+91 98765 43210" required>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 2: Delivery Address -->
+            <div class="card  rounded-4 shadow-sm p-4 mb-4">
+              <h5 class="font-heading mb-3"><i class="bi bi-geo-alt me-2 text-primary"></i> 2. Delivery Shipping Address
+              </h5>
+              <div class="row g-3">
+                <div class="col-12">
+                  <label for="custAddress" class="form-label small fw-bold text-muted">Street Address & Flat No.
+                    *</label>
+                  <input type="text" class="form-control" id="custAddress"
+                    placeholder="Flat 402, Rosewood Heights, Bandra West" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="custPincode" class="form-label small fw-bold text-muted">6-Digit Pincode *</label>
+                  <input type="text" class="form-control" id="custPincode" placeholder="400001" maxlength="6" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="custCity" class="form-label small fw-bold text-muted">City *</label>
+                  <select class="form-select" id="custCity" required>
+                    <option value="Mumbai" selected>Mumbai</option>
+                    <option value="Delhi">Delhi NCR</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 3: Delivery Timing Slot -->
+            <div class="card  rounded-4 shadow-sm p-4 mb-4">
+              <h5 class="font-heading mb-3"><i class="bi bi-clock me-2 text-primary"></i> 3. Delivery Schedule</h5>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="deliveryDate" class="form-label small fw-bold text-muted">Delivery Date *</label>
+                  <input type="date" class="form-control" id="deliveryDate" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="deliveryTimeSlot" class="form-label small fw-bold text-muted">Time Slot *</label>
+                  <select class="form-select" id="deliveryTimeSlot" required>
+                    <option value="Morning (9 AM - 12 PM)">Morning (9 AM - 12 PM)</option>
+                    <option value="Afternoon (12 PM - 4 PM)">Afternoon (12 PM - 4 PM)</option>
+                    <option value="Evening (6 PM - 9 PM)" selected>Evening (6 PM - 9 PM) Prime</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- Section 4: Payment Selection -->
+            <div class="card  rounded-4 shadow-sm p-4 mb-4">
+              <h5 class="font-heading mb-3"><i class="bi bi-credit-card me-2 text-primary"></i> 4. Payment Method</h5>
+              <div class="form-check p-3 border rounded-3 mb-2 bg-cream">
+                <input class="form-check-input ms-0 me-2" type="radio" name="paymentMethod" id="payUPI" value="UPI"
+                  checked>
+                <label class="form-check-label fw-bold" for="payUPI">
+                  UPI Instant Pay (Google Pay / PhonePe / Paytm / BHIM)
+                </label>
+              </div>
+              <div class="form-check p-3 border rounded-3 mb-2">
+                <input class="form-check-input ms-0 me-2" type="radio" name="paymentMethod" id="payCard"
+                  value="Credit/Debit Card">
+                <label class="form-check-label fw-bold" for="payCard">
+                  Credit or Debit Card (Visa / MasterCard / RuPay)
+                </label>
+              </div>
+              <div class="form-check p-3 border rounded-3 mb-2">
+                <input class="form-check-input ms-0 me-2" type="radio" name="paymentMethod" id="payCOD"
+                  value="Cash on Delivery">
+                <label class="form-check-label fw-bold" for="payCOD">
+                  Cash on Delivery (COD)
+                </label>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- SUMMARY COLUMN -->
+          <div class="col-lg-5">
+            <div class="card rounded-4 shadow-sm p-4 sticky-top" style="top: 90px;">
+              <h5 class="font-heading mb-3 border-bottom pb-2">Order Basket Summary</h5>
+              <div id="checkoutSummaryItems" class="mb-3" style="max-height: 250px; overflow-y: auto;">
+                <!-- Summary items -->
+              </div>
+
+              <!-- Coupon Bar -->
+              <div class="input-group mb-3">
+                <input type="text" class="form-control text-uppercase" id="checkoutCouponInput"
+                  placeholder="Promo Code">
+                <button class="btn btn-outline-cake" type="button" id="checkoutApplyCouponBtn">Apply</button>
+              </div>
+
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-muted">Subtotal</span>
+                <span class="fw-bold" id="checkoutSubtotal">₹0</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2 text-success">
+                <span>Discount</span>
+                <span class="fw-bold" id="checkoutDiscount">-₹0</span>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-muted">Delivery Charge</span>
+                <span class="fw-bold text-dark" id="checkoutDelivery">₹0</span>
+              </div>
+              <div class="d-flex justify-content-between mb-3">
+                <span class="text-muted">GST Tax (5%)</span>
+                <span class="fw-bold text-dark" id="checkoutTax">₹0</span>
+              </div>
+
+              <hr>
+
+              <div class="d-flex justify-content-between align-items-baseline mb-4">
+                <h5 class="font-heading fw-bold mb-0">Total Amount</h5>
+                <span class="fs-4 fw-bold text-primary" id="checkoutGrandTotal">₹0</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary-cake btn-lg w-100 rounded-pill">
+                Place Order & Pay <i class="bi bi-shield-check ms-1"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ORDER SUCCESS CONFIRMATION MODAL -->
+  <div class="modal fade" id="orderSuccessModal" tabindex="-1" aria-labelledby="orderSuccessLabel" aria-hidden="true"
+    data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow-lg text-center p-4">
+        <div class="modal-body">
+          <div class="mb-3 text-success display-1"><i class="bi bi-check-circle-fill"></i></div>
+          <h3 class="font-heading fw-bold mb-2">Order Confirmed!</h3>
+          <p class="text-muted small mb-3">Thank you for ordering with Patisserie Rose. Your cake is queued for fresh
+            morning baking.</p>
+
+          <div class="p-3 bg-cream rounded-3 text-start mb-3 border">
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Order ID:</span>
+              <strong class="text-primary" id="orderSuccessId">#CK-00000</strong>
+            </div>
+            <div class="d-flex justify-content-between mb-1">
+              <span class="text-muted">Total Paid:</span>
+              <strong id="orderSuccessTotal">₹0</strong>
+            </div>
+            <div class="d-flex justify-content-between">
+              <span class="text-muted">Shipping Address:</span>
+              <small class="fw-semibold text-end" id="orderSuccessAddress" style="max-width: 200px;"></small>
+            </div>
+          </div>
+
+          <a href="index.html" class="btn btn-primary-cake rounded-pill px-4">Return to Home Page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data/products.js"></script>
+  <script src="assets/js/core/storage.js"></script>
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/toast.js"></script>
+  <script src="assets/js/commerce/cart.js"></script>
+  <script src="assets/js/commerce/wishlist.js"></script>
+  <script src="assets/js/commerce/coupons.js"></script>
+  <script src="assets/js/commerce/orders.js"></script>
+  <script src="assets/js/checkout/checkout.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    // Set default tomorrow date
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('deliveryDate');
+      if (dateInput) {
+        const tomorrow = new Date();
+        tomorrow.setDate(tomorrow.getDate() + 1);
+        dateInput.value = tomorrow.toISOString().split('T')[0];
+      }
+    });
+  </script>
+</body>
+
+</html>

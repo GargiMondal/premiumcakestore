@@ -1,0 +1,51 @@
+/* CAKE ECOMMERCE - Base Global Styles (@cake-frontend) */
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-base-bg);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+  color: var(--color-text-dark);
+  font-weight: 700;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-normal);
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+}
+
+.text-primary {
+  color: var(--color-primary) !important;
+}
+
+.bg-primary {
+  background-color: var(--color-primary) !important;
+}
+
+.bg-cream {
+  background-color: var(--color-base-bg) !important;
+}
+
+.bg-soft-beige {
+  background-color: var(--color-secondary-bg) !important;
+}
+
+.hover-primary:hover {
+  color: var(--color-primary) !important;
+}
+
+.tiny {
+  font-size: 0.75rem;
+}

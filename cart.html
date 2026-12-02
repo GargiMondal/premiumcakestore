@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | Patisserie Rose</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar py-2 text-center fw-medium">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span><i class="bi bi-shield-check me-1"></i> 100% Safe Delivery Guarantee</span>
+      <span><i class="bi bi-truck me-1"></i> Express Delivery | Free shipping over ₹1,999</span>
+      <span class="d-none d-md-inline"><i class="bi bi-telephone me-1"></i> +91 98765 43210</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header py-3 sticky-top">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="d-flex align-items-center text-decoration-none">
+        <span class="font-heading fs-2 fw-bold text-dark me-2">Patisserie Rose</span>
+        <span class="badge bg-soft-beige text-primary border rounded-pill px-2 py-1 small">Cart</span>
+      </a>
+      <a href="shop.html" class="btn btn-outline-cake rounded-pill px-3">
+        <i class="bi bi-arrow-left me-1"></i> Continue Shopping
+      </a>
+    </div>
+  </header>
+
+  <!-- CART PAGE CONTAINER -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h1 class="font-heading display-6 fw-bold mb-4">Your Shopping Basket</h1>
+
+      <div class="row g-4">
+        <!-- CART ITEMS TABLE -->
+        <div class="col-lg-8">
+          <div class="card  rounded-4 shadow-sm p-3 p-md-4">
+            <div class="table-responsive">
+              <table class="table table-borderless align-middle mb-0">
+                <thead class="border-bottom text-uppercase text-muted small">
+                  <tr>
+                    <th scope="col" style="min-width: 240px;">Cake Item</th>
+                    <th scope="col">Price</th>
+                    <th scope="col">Quantity</th>
+                    <th scope="col">Total</th>
+                    <th scope="col">Remove</th>
+                  </tr>
+                </thead>
+                <tbody id="cartTableBody">
+                  <!-- Rendered dynamically via main.js -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- ORDER SUMMARY & COUPON SIDEBAR -->
+        <div class="col-lg-4">
+          <!-- Promo Coupon Card -->
+          <div class="card  rounded-4 shadow-sm p-4 mb-4 bg-cream">
+            <h5 class="font-heading mb-3 fs-6">Apply Promo Coupon</h5>
+            <div class="input-group mb-2">
+              <input type="text" class="form-control text-uppercase" id="cartCouponInput"
+                placeholder="Enter SWEET10 or PARTY20">
+              <button class="btn btn-primary-cake" type="button" id="cartApplyCouponBtn">Apply</button>
+            </div>
+            <small class="text-muted">Use <strong>SWEET10</strong> for 10% off or <strong>PARTY20</strong> for 20% off
+              orders > ₹2,000.</small>
+          </div>
+
+          <!-- Price Summary Card -->
+          <div class="card border rounded-4 shadow-sm p-4">
+            <h5 class="font-heading mb-3 border-bottom pb-2">Order Price Summary</h5>
+
+            <div class="d-flex justify-content-between mb-2">
+              <span class="text-muted">Subtotal</span>
+              <span class="fw-bold" id="cartSubtotal">₹0</span>
+            </div>
+
+            <div class="d-flex justify-content-between mb-2 text-success">
+              <span>Promo Discount</span>
+              <span class="fw-bold" id="cartDiscount">-₹0</span>
+            </div>
+
+            <div class="d-flex justify-content-between mb-2">
+              <span class="text-muted">Express Delivery Fee</span>
+              <span class="fw-bold text-dark" id="cartDelivery">₹0</span>
+            </div>
+
+            <div class="d-flex justify-content-between mb-3">
+              <span class="text-muted">GST Tax (5%)</span>
+              <span class="fw-bold text-dark" id="cartTax">₹0</span>
+            </div>
+
+            <hr class="my-3">
+
+            <div class="d-flex justify-content-between align-items-baseline mb-4">
+              <h5 class="font-heading fw-bold mb-0">Grand Total</h5>
+              <span class="fs-4 fw-bold text-primary" id="cartGrandTotal">₹0</span>
+            </div>
+
+            <a href="checkout.html" class="btn btn-primary-cake btn-lg w-100 rounded-pill">
+              Proceed to Checkout <i class="bi bi-arrow-right ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer pt-5 pb-4 mt-5">
+    <div class="container text-center text-md-start">
+      <p class="text-muted small mb-0">&copy; 2026 Patisserie Rose. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data/products.js"></script>
+  <script src="assets/js/core/storage.js"></script>
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/toast.js"></script>
+  <script src="assets/js/commerce/cart.js"></script>
+  <script src="assets/js/commerce/wishlist.js"></script>
+  <script src="assets/js/commerce/coupons.js"></script>
+  <script src="assets/js/commerce/orders.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btnCoupon = document.getElementById('cartApplyCouponBtn');
+      const inputCoupon = document.getElementById('cartCouponInput');
+      if (btnCoupon && inputCoupon) {
+        btnCoupon.addEventListener('click', () => {
+          CouponManager.applyCoupon(inputCoupon.value);
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

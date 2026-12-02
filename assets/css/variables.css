@@ -1,0 +1,35 @@
+/* CAKE ECOMMERCE - Design Tokens (@cake-brand & @cake-frontend) */
+
+:root {
+  /* Color System */
+  --color-primary: #B85C6E;
+  --color-primary-hover: #9E4A5B;
+  --color-primary-light: #F8ECEE;
+  --color-secondary-bg: #F5E9DF;
+  --color-base-bg: #FFF9F4;
+  --color-text-dark: #2D2526;
+  --color-text-muted: #75696A;
+  --color-accent: #D99A8C;
+  --color-white: #FFFFFF;
+  --color-border: #EFE4DA;
+  --color-success: #2E7D32;
+  --color-danger: #C62828;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(45, 37, 38, 0.04);
+  --shadow-md: 0 8px 24px rgba(45, 37, 38, 0.06);
+  --shadow-lg: 0 16px 40px rgba(45, 37, 38, 0.12);
+
+  /* Transitions */
+  --transition-normal: 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}

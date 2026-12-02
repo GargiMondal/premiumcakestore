@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Patisserie Rose</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 CSS & Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="top-bar py-2 text-center fw-medium">
+    <div class="container d-flex justify-content-between align-items-center">
+      <span><i class="bi bi-geo-alt me-1"></i> Delivering to Mumbai, Delhi & Bengaluru</span>
+      <span><i class="bi bi-truck me-1"></i> Express Same-Day Delivery Available!</span>
+      <span class="d-none d-md-inline"><i class="bi bi-telephone me-1"></i> +91 98765 43210</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="main-header py-3 sticky-top">
+    <div class="container d-flex align-items-center justify-content-between">
+      <a href="index.html" class="d-flex align-items-center text-decoration-none">
+        <span class="font-heading fs-2 fw-bold text-dark me-2">Patisserie Rose</span>
+      </a>
+      <div class="d-flex align-items-center gap-3">
+        <a href="shop.html" class="btn btn-outline-secondary rounded-circle p-2" aria-label="Shop"><i
+            class="bi bi-shop fs-5"></i></a>
+        <a href="cart.html" class="btn btn-primary-cake rounded-pill px-3 py-2 d-flex align-items-center"
+          aria-label="View Cart">
+          <i class="bi bi-bag-heart fs-5 me-2"></i>
+          <span class="fw-semibold">Cart</span>
+          <span class="badge bg-white text-primary ms-2 rounded-pill cart-badge-count" style="display:none;">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Desktop Navigation Bar -->
+  <nav class="nav-main d-none d-lg-block">
+    <div class="container">
+      <ul class="nav justify-content-between gap-1 py-3">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="shop.html">Shop All Cakes</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html?category=celebration">Celebration Cakes</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html?category=wedding">Wedding & Anniversary</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html?category=chocolate">Belgian Chocolate</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Our Heritage</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Custom Order</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PRODUCT MAIN SECTION -->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb small">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item"><a href="shop.html">Shop</a></li>
+          <li class="breadcrumb-item active" aria-current="page" id="pdTitleBreadcrumb">Product Details</li>
+        </ol>
+      </nav>
+
+      <div class="row g-5">
+        <!-- Gallery Column -->
+        <div class="col-lg-6">
+          <div class="main-img-container mb-3 rounded-4 overflow-hidden shadow-sm border position-relative"
+            style="height: 440px;">
+            <img id="pdMainImage" src="" alt="Cake Image" class="w-100 h-100 object-fit-cover">
+          </div>
+          <div class="d-flex" id="pdThumbnails">
+            <!-- Dynamic thumbnails -->
+          </div>
+        </div>
+
+        <!-- Details & Options Column -->
+        <div class="col-lg-6">
+          <span class="badge bg-success mb-2 px-3 py-2 rounded-pill">100% Fresh Daily Baked</span>
+          <h1 class="font-heading display-6 fw-bold mb-2" id="pdTitle">Royal Dark Chocolate Truffle Cake</h1>
+          <div class="d-flex align-items-center mb-3" id="pdRating">
+            <!-- Dynamic rating -->
+          </div>
+
+          <div class="mb-4 p-3 bg-cream rounded-4 border">
+            <div class="d-flex align-items-baseline">
+              <span class="display-6 fw-bold text-primary me-2" id="pdPrice">₹1,499</span>
+              <small class="text-muted" id="pdUnitPriceHint">(Unit price)</small>
+            </div>
+            <small class="text-muted d-block mt-1"><i class="bi bi-check-circle-fill text-success me-1"></i> Inclusive
+              of all taxes. Free delivery over ₹1,999.</small>
+          </div>
+
+          <!-- Size Selector -->
+          <div class="mb-4">
+            <label class="fw-bold small text-uppercase text-muted d-block mb-2">Select Cake Weight / Size</label>
+            <div id="pdSizes" class="d-flex flex-wrap">
+              <!-- Dynamic size buttons -->
+            </div>
+          </div>
+
+          <!-- Eggless Option Toggle -->
+          <div class="mb-4 p-3 border rounded-3 bg-light">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" id="pdEgglessCheck">
+              <label class="form-check-label fw-bold text-dark" for="pdEgglessCheck">
+                Make this cake 100% Eggless (+₹100)
+              </label>
+            </div>
+            <small class="text-muted d-block ms-4 mt-1">Baked separately in our 100% pure vegetarian confectionery
+              oven.</small>
+          </div>
+
+          <!-- Custom Cake Inscription Message -->
+          <div class="mb-4">
+            <label for="pdCakeMessage" class="fw-bold small text-uppercase text-muted d-block mb-2">Custom Cake Message
+              (Max 40 chars)</label>
+            <input type="text" id="pdCakeMessage" class="form-control rounded-3"
+              placeholder="e.g., Happy 25th Birthday Ananya!" maxlength="40">
+          </div>
+
+          <!-- Delivery Pincode Lookup -->
+          <div class="mb-4 p-3 border rounded-4 bg-white shadow-sm">
+            <label for="pdPincodeInput" class="fw-bold small text-uppercase text-muted d-block mb-2">Check Delivery Date
+              & Pincode</label>
+            <div class="input-group">
+              <input type="text" id="pdPincodeInput" class="form-control"
+                placeholder="Enter 6-digit Pincode (e.g. 400001)" maxlength="6">
+              <button class="btn btn-outline-cake" type="button" id="pdPincodeCheckBtn">Check Availability</button>
+            </div>
+            <div id="pdPincodeResult"></div>
+          </div>
+
+          <!-- Quantity Stepper & Actions -->
+          <div class="d-flex align-items-center gap-3 mb-4">
+            <div class="input-group" style="width: 130px;">
+              <button class="btn btn-outline-secondary" type="button" id="pdQtyMinus">-</button>
+              <input type="text" class="form-control text-center bg-white fw-bold" id="pdQtyInput" value="1" readonly>
+              <button class="btn btn-outline-secondary" type="button" id="pdQtyPlus">+</button>
+            </div>
+            <button class="btn btn-primary-cake btn-lg flex-grow-1" id="pdAddToCartBtn">
+              <i class="bi bi-bag-plus me-2"></i> Add to Shopping Cart
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABS SECTION -->
+      <div class="mt-5 pt-4 border-top">
+        <ul class="nav nav-tabs justify-content-center border-bottom-0 mb-4" id="pdTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button class="nav-link active font-heading px-4 py-2" id="desc-tab" data-bs-toggle="tab"
+              data-bs-target="#desc-tab-pane" type="button">Tasting Notes</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link font-heading px-4 py-2" id="ingredients-tab" data-bs-toggle="tab"
+              data-bs-target="#ingredients-tab-pane" type="button">Ingredients</button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button class="nav-link font-heading px-4 py-2" id="care-tab" data-bs-toggle="tab"
+              data-bs-target="#care-tab-pane" type="button">Delivery & Care</button>
+          </li>
+        </ul>
+        <div class="tab-content max-width-800 mx-auto p-4 bg-cream rounded-4 border" id="pdTabContent">
+          <div class="tab-pane fade show active" id="desc-tab-pane" role="tabpanel">
+            <p class="lead text-muted mb-0" id="pdDescription"></p>
+          </div>
+          <div class="tab-pane fade" id="ingredients-tab-pane" role="tabpanel">
+            <p class="text-muted mb-0" id="pdIngredients"></p>
+          </div>
+          <div class="tab-pane fade" id="care-tab-pane" role="tabpanel">
+            <p class="text-muted mb-0" id="pdStorageCare"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer pt-5 pb-4 mt-5">
+    <div class="container text-center text-md-start">
+      <p class="text-muted small mb-0">&copy; 2026 Patisserie Rose. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data/products.js"></script>
+  <script src="assets/js/core/storage.js"></script>
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/toast.js"></script>
+  <script src="assets/js/commerce/cart.js"></script>
+  <script src="assets/js/commerce/wishlist.js"></script>
+  <script src="assets/js/commerce/coupons.js"></script>
+  <script src="assets/js/commerce/orders.js"></script>
+  <script src="assets/js/product/product-detail.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

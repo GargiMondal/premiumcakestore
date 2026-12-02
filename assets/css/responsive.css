@@ -1,0 +1,21 @@
+/* CAKE ECOMMERCE - Responsive Breakpoint Rules (@cake-frontend) */
+
+@media (max-width: 767px) {
+  .sticky-bottom-nav {
+    display: flex !important;
+  }
+
+  body {
+    padding-bottom: 60px; /* Offset for mobile bottom bar */
+  }
+
+  .main-header .global-search-input {
+    font-size: 0.85rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .sticky-bottom-nav {
+    display: none !important;
+  }
+}
